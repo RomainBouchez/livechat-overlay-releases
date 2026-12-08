@@ -10,7 +10,7 @@ Les mèmes que tes potes envoient sur Discord s'affichent **directement sur ton 
 
 | # | Ce que tu fais | Où |
 | :-: | :-- | :-- |
-| 1 | **Télécharge et installe** l'appli | [⬇️ Télécharger l'installeur](https://github.com/RomainBouchez/livechat-overlay-releases/raw/main/LiveChat%20Overlay_0.1.0_x64-setup.exe) |
+| 1 | **Télécharge et installe** l'appli | [⬇️ Télécharger l'installeur](https://github.com/RomainBouchez/livechat-overlay-releases/releases/download/v0.1.1/LiveChat.Overlay_0.1.1_x64-setup.exe) |
 | 2 | **Crée ton lien d'overlay** | Sur Discord : `/gérer-mes-overlays` |
 | 3 | **Colle le lien** dans l'appli | Fenêtre *LiveChat Overlay* → **Enregistrer & Activer** |
 | 4 | **Passe ton jeu en « Plein écran fenêtré »** | Réglages vidéo du jeu |
@@ -29,7 +29,7 @@ Détails de chaque étape juste en dessous 👇
 
 ## 1️⃣ Installer l'appli
 
-1. Télécharge [`LiveChat Overlay_0.1.0_x64-setup.exe`](https://github.com/RomainBouchez/livechat-overlay-releases/raw/main/LiveChat%20Overlay_0.1.0_x64-setup.exe).
+1. Télécharge [`LiveChat.Overlay_0.1.1_x64-setup.exe`](https://github.com/RomainBouchez/livechat-overlay-releases/releases/download/v0.1.1/LiveChat.Overlay_0.1.1_x64-setup.exe).
 2. Double-clique dessus et suis l'installation.
 
 > ⚠️ **Windows affiche « Windows a protégé votre ordinateur » ?** C'est normal : l'installeur n'est pas signé numériquement.
@@ -99,7 +99,7 @@ Tu peux aussi envoyer des mèmes sur l'écran des potes qui ont l'appli lancée.
 L'appli vit dans la **zone de notification**, près de l'horloge (clique sur `^` si tu ne vois pas l'icône).
 
 - **Clic gauche** sur l'icône : ouvre la fenêtre de configuration.
-- **Clic droit** : menu rapide (paramètres, choix de la zone, pause, son coupé, recharger, quitter).
+- **Clic droit** : menu rapide (paramètres, taille de l'affichage, bordure, pause, son coupé, recharger, quitter).
 - **Fermer la fenêtre ne ferme pas l'appli** : pour la quitter pour de vrai, utilise **Quitter** (dans la fenêtre ou dans le menu de l'icône).
 
 **Raccourcis clavier**, utilisables même en plein jeu :
@@ -109,18 +109,17 @@ L'appli vit dans la **zone de notification**, près de l'horloge (clique sur `^`
 | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>M</kbd> | Couper / remettre le son |
 | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd> | Pause : masque l'overlay et coupe le son |
 
-**Dans la fenêtre de configuration**, tu peux aussi régler le **volume**, cocher *Lancer automatiquement au démarrage de Windows* (recommandé : tu n'y penses plus), et cliquer sur **Recharger** si l'overlay se comporte bizarrement.
+**Dans la fenêtre de configuration**, sous **Options avancées**, tu peux aussi régler le **volume**, cocher *Lancer automatiquement au démarrage de Windows* (recommandé : tu n'y penses plus), et cliquer sur **Recharger** si l'overlay se comporte bizarrement.
 
 ---
 
 ## 🎯 Choisir où les mèmes s'affichent
 
-Par défaut, les mèmes occupent **tout l'écran**. Pour les cantonner à un coin :
+Par défaut, les mèmes occupent **tout l'écran**. Pour les cantonner à un coin, ouvre **Options avancées** dans la fenêtre de configuration :
 
-- **🎯 Choisir la zone** : un cadre apparaît à l'écran. Glisse-le pour le déplacer, tire sur ses bords pour le redimensionner, puis clique sur **✅ Valider cette zone**. Le bouton **📐 Ratio 16:9** cale le cadre au bon format.
-- **Ou saisis les valeurs** : renseigne **X, Y, Largeur, Hauteur** (en pixels, `0, 0` = coin haut-gauche de l'écran principal) puis clique sur **✔️ Appliquer**.
+- **🎯 Modifier la taille** : un cadre apparaît à l'écran. Glisse-le pour le déplacer, tire sur ses bords pour le redimensionner, puis clique sur **✅ Valider cette zone**. Le bouton **📐 Ratio 16:9** cale le cadre au bon format.
+- **Revenir à tout l'écran** : rouvre le cadre et clique sur **🖥️ Plein écran**.
 - **👁️ Bordure** : affiche un contour pour voir où se trouve la zone.
-- **🖥️ Plein écran** : revient à l'écran entier.
 
 ---
 
@@ -142,8 +141,8 @@ L'overlay est transparent et laisse passer tous les clics : il ne vole pas le fo
 | **Rien par-dessus mon jeu** | Passe le jeu en **Plein écran fenêtré** (voir plus haut). |
 | **Mon pseudo n'est pas dans la liste `cible`** | L'appli doit tourner avec ton lien enregistré. Clique sur **Recharger**. Vérifie que tu as copié le lien en entier, avec le `?token=…` à la fin. |
 | **Pas de son** | Regarde le bouton 🔊 / 🔇 et le curseur de volume, ou appuie sur <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd>. |
-| **Les mèmes sont sur le mauvais écran** | Change l'**Écran d'affichage** dans la fenêtre, puis **Enregistrer & Activer**. |
-| **Le fond n'est pas transparent** | Coche **Forcer le fond transparent** (activé par défaut), puis **Enregistrer & Activer**. |
+| **Les mèmes sont sur le mauvais écran** | Change l'**Écran d'affichage** (Options avancées), puis **Enregistrer & Activer**. |
+| **Le fond n'est pas transparent** | Coche **Forcer le fond transparent** (Options avancées, activé par défaut), puis **Enregistrer & Activer**. |
 | **« Vous n'avez pas le rôle requis »** sur Discord | Demande à Romain de te donner le rôle nécessaire. |
 | **« Le pseudo … est déjà utilisé »** | Choisis-en un autre : un pseudo est unique sur le serveur. |
 | **J'ai perdu ou fait fuiter mon lien** | `/gérer-mes-overlays` → ton overlay → **🔄 Régénérer le lien**, puis colle le nouveau dans l'appli. |
@@ -154,5 +153,5 @@ Toujours bloqué ? Envoie un message à Romain avec une capture de la fenêtre d
 
 ## 🔄 Mettre à jour / désinstaller
 
-- **Mise à jour** : quand une nouvelle version est publiée, un bandeau **Nouvelle version disponible** apparaît dans la fenêtre de configuration, avec un bouton **Télécharger**. Tu peux aussi reprendre l'installeur depuis [cette page](https://github.com/RomainBouchez/livechat-overlay-releases) et le relancer.
+- **Mise à jour** : quand une nouvelle version est publiée, un bandeau **Nouvelle version disponible** apparaît dans la fenêtre de configuration, avec un bouton **Télécharger**. Tu peux aussi reprendre l'installeur depuis [cette page](https://github.com/RomainBouchez/livechat-overlay-releases/releases/latest) et le relancer.
 - **Désinstaller** : *Paramètres Windows → Applications → LiveChat Overlay → Désinstaller*.
